@@ -8615,6 +8615,32 @@
         "repo": "FlicLabs/mcpmails-mcp",
         "sha": "6a0d1f291bf2bcfe5f01d45bb3d812a3e45376bb"
       }
+    },
+    {
+      "name": "droply",
+      "description": "Put a page Claude wrote, a site folder or any file online at name.droply.page and get the link back. Ask again and the same link shows the new version; add a password, rename or take it offline from the chat. Registers Droply's hosted MCP server (OAuth in the browser, so Claude never holds a key) and the droply-publish skill.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Droply",
+        "url": "https://droply.so"
+      },
+      "homepage": "https://droply.so",
+      "repository": "https://github.com/fcl11/droply-cli",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "hosting",
+        "publish",
+        "static-site",
+        "share",
+        "oauth"
+      ],
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "fcl11/droply-cli",
+        "sha": "c84a417a931f991bb29d34fd8c680cf31eae552d"
+      }
     }
   ]
 }
